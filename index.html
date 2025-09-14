@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programme d'affiliation Instant Eats</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #3B82F6 0%, #8B5CF6 50%, #EC4899 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        .tooltip:hover .tooltip-text {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-feather="box" class="text-indigo-600 w-8 h-8"></i>
+                <span class="text-xl font-bold text-gray-800">Instant Eats</span>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-600 hover:text-indigo-600 transition">Accueil</a>
+                <a href="#how" class="text-gray-600 hover:text-indigo-600 transition">Comment ça marche</a>
+                <a href="#benefits" class="text-gray-600 hover:text-indigo-600 transition">Avantages</a>
+                <a href="#stats" class="text-gray-600 hover:text-indigo-600 transition">Statistiques</a>
+                <a href="#faq" class="text-gray-600 hover:text-indigo-600 transition">FAQ</a>
+            </nav>
+            <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-full font-medium transition hover-scale">
+                Devenir affilié maintenant
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="py-20 bg-gradient-to-r from-indigo-50 to-purple-50">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Gagne de l'argent avec <span class="gradient-text">Instant Eats</span><br>
+                    <span class="text-2xl md:text-3xl font-semibold">Ton réseau, tes revenus</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8">
+                    Transforme tes followers et tes amis en commissions récurrentes.
+                    3,99€/mois par abonnement, et tu touches une partie de chaque vente.
+                </p>
+                <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white px-8 py-3 rounded-full font-bold text-lg shadow-lg hover-scale transition">
+                    Créer mon compte Gumroad
+                </a>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <div class="relative">
+                    <img src="http://static.photos/food/640x360/1" alt="Plat Instant Eats" class="rounded-xl shadow-xl w-full">
+                    <div class="absolute -bottom-5 -right-5 bg-white p-3 rounded-xl shadow-lg">
+                        <div class="flex items-center bg-green-100 px-4 py-2 rounded-full">
+                            <i data-feather="dollar-sign" class="text-green-600 mr-2"></i>
+                            <span class="font-bold text-green-700">+3,99€/mois</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 1 -->
+    <section id="how" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Étape 1</h2>
+                <h3 class="text-4xl md:text-5xl font-bold gradient-text">Ton compte Gumroad = ton compte affilié</h3>
+            </div>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-sm">
+                        <div class="flex items-start mb-6">
+                            <div class="bg-indigo-100 p-3 rounded-full mr-4">
+                                <span class="text-indigo-600 font-bold text-xl">1</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-gray-800 mb-2">Crée ton compte gratuit sur Gumroad</h4>
+                                <p class="text-gray-600">Simple et rapide, sans engagement</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start mb-6">
+                            <div class="bg-indigo-100 p-3 rounded-full mr-4">
+                                <span class="text-indigo-600 font-bold text-xl">2</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-gray-800 mb-2">Plateforme sécurisée et fiable</h4>
+                                <p class="text-gray-600">Paiements protégés et automatiques</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-indigo-100 p-3 rounded-full mr-4">
+                                <span class="text-indigo-600 font-bold text-xl">3</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-gray-800 mb-2">Suivi clair de tes ventes et commissions</h4>
+                                <p class="text-gray-600">Tableau de bord intuitif</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <div class="relative">
+                        <img src="http://static.photos/technology/640x360/2" alt="Dashboard Gumroad" class="rounded-xl shadow-lg w-full">
+                        <div class="absolute -bottom-5 -left-5 bg-white p-4 rounded-xl shadow-lg">
+                            <div class="flex items-center">
+                                <i data-feather="arrow-right" class="text-indigo-600 mr-2"></i>
+                                <span class="font-bold text-gray-800">Inscription → Lien affilié → Commission</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-16" data-aos="fade-up">
+                <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-full font-bold text-lg shadow-lg hover-scale transition">
+                    Créer mon compte maintenant
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Ils parlent de <span class="gradient-text">nous</span></h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm" data-aos="fade-up">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-indigo-100 p-3 rounded-full mr-4">
+                            <i data-feather="user" class="text-indigo-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-800">projet10d</h4>
+                            <p class="text-gray-500">Affilié depuis 8 mois</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Je touche plusieurs milliers d euros par mois avec Instant Eats C est devenu ma principale source de revenus"</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-purple-100 p-3 rounded-full mr-4">
+                            <i data-feather="user" class="text-purple-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-800">le_macac</h4>
+                            <p class="text-gray-500">Affilié depuis 3 mois</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Je touche environ 200€ par mois sans forcer Enfin de l argent de poche passif qui tombe chaque mois"</p>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <p class="text-gray-500 mb-6">Vous aussi partagez votre expérience</p>
+                <a href="mailto:instant.eats@gmx.com" class="text-indigo-600 hover:text-indigo-800 font-medium">Contactez-nous pour ajouter votre commentaire</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 2 -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Étape 2</h2>
+                <h3 class="text-4xl md:text-5xl font-bold gradient-text">Active ton affiliation officielle</h3>
+            </div>
+            <div class="flex flex-col md:flex-row-reverse items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-left">
+                    <div class="bg-white p-8 rounded-xl shadow-sm">
+                        <p class="text-gray-600 mb-6">Après ton inscription sur Gumroad :</p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                                <span>Contacte-nous via nos réseaux pour valider ton affiliation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                                <span>Indique ton nom et ton lien Gumroad</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                                <span>Mentionne que tu veux devenir affilié Instant Eats</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                                <span>Ajoute tes idées de promotion</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <h4 class="font-bold text-gray-800 mb-4">Nos réseaux :</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://www.instagram.com/instant_eats_?igsh=cTRkbWo2dTU5dHU%3D&utm_source=qr" class="bg-pink-100 hover:bg-pink-200 text-pink-600 p-3 rounded-full transition">
+                                    <i data-feather="instagram"></i>
+                                </a>
+                                <a href="https://x.com/instant_eats?s=21" class="bg-blue-100 hover:bg-blue-200 text-blue-600 p-3 rounded-full transition">
+                                    <i data-feather="twitter"></i>
+                                </a>
+                                <a href="#" class="bg-red-100 hover:bg-red-200 text-red-600 p-3 rounded-full transition">
+                                    <i data-feather="mail"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <img src="http://static.photos/people/640x360/3" alt="Contact Instant Eats" class="rounded-xl shadow-lg w-full">
+                </div>
+            </div>
+            <div class="text-center mt-16" data-aos="fade-up">
+                <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-full font-bold text-lg shadow-lg hover-scale transition">
+                    Je contacte Instant Eats
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 3 -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Étape 3</h2>
+                <h3 class="text-4xl md:text-5xl font-bold gradient-text">Publie, partage, gagne</h3>
+            </div>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <div class="bg-gray-50 p-8 rounded-xl shadow-sm">
+                        <ul class="space-y-6">
+                            <li class="flex items-start">
+                                <div class="bg-purple-100 p-2 rounded-full mr-4">
+                                    <i data-feather="video" class="text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-gray-800 mb-2">Vidéos courtes 10-20s</h4>
+                                    <p class="text-gray-600">Plats colorés et tendances qui donnent envie</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="bg-purple-100 p-2 rounded-full mr-4">
+                                    <i data-feather="smile" class="text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-gray-800 mb-2">Montre la simplicité</h4>
+                                    <p class="text-gray-600">Et le plaisir de cuisiner avec Instant Eats</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="bg-purple-100 p-2 rounded-full mr-4">
+                                    <i data-feather="link" class="text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-gray-800 mb-2">Lien affilié visible</h4>
+                                    <p class="text-gray-600">Avec CTA clair : "Essai gratuit 7 jours, puis 3,99€/mois"</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="bg-purple-100 p-2 rounded-full mr-4">
+                                    <i data-feather="calendar" class="text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-gray-800 mb-2">Au moins 1 vidéo/post par mois</h4>
+                                    <p class="text-gray-600">Pour rester affilié et continuer à gagner</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <div class="relative">
+                        <img src="http://static.photos/office/640x360/4" alt="Création de contenu" class="rounded-xl shadow-lg w-full">
+                        <div class="absolute -bottom-5 -right-5 bg-white p-4 rounded-xl shadow-lg">
+                            <div class="flex flex-col space-y-2">
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 bg-indigo-500 rounded-full mr-2"></div>
+                                    <span class="text-sm font-medium">Idée</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 bg-purple-500 rounded-full mr-2"></div>
+                                    <span class="text-sm font-medium">Création</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 bg-pink-500 rounded-full mr-2"></div>
+                                    <span class="text-sm font-medium">Publication</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-4 h-4 bg-green-500 rounded-full mr-2"></div>
+                                    <span class="text-sm font-medium">Commission reçue</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-16" data-aos="fade-up">
+                <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-full font-bold text-lg shadow-lg hover-scale transition">
+                    Je commence à publier mes pubs
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="benefits" class="py-20 bg-gradient-to-r from-indigo-50 to-purple-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Avantages <span class="gradient-text">exclusifs</span></h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Découvre pourquoi notre programme d'affiliation est unique</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-scale transition" data-aos="fade-up" data-aos-delay="0">
+                    <div class="bg-indigo-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="dollar-sign" class="text-indigo-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Commissions récurrentes</h3>
+                    <p class="text-gray-600">Chaque abonné actif rapporte chaque mois, sans limite de durée</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-scale transition" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-purple-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="share-2" class="text-purple-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Pas de limite de partage</h3>
+                    <p class="text-gray-600">Partage autant que tu veux, plus tu partages, plus tu gagnes</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-scale transition" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-pink-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="bar-chart-2" class="text-pink-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Tableau de bord moderne</h3>
+                    <p class="text-gray-600">Suis tes ventes et gains en temps réel avec des graphiques interactifs</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover-scale transition" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-green-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="award" class="text-green-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Gamification</h3>
+                    <p class="text-gray-600">Badges et niveaux pour te motiver à atteindre tes objectifs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section id="stats" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Tes gains <span class="gradient-text">concrets</span></h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Découvre combien tu peux gagner avec notre système de commissions progressives</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-8 mb-16">
+                <div class="bg-gradient-to-br from-indigo-600 to-purple-600 p-8 rounded-xl shadow-lg text-white" data-aos="fade-up">
+                    <h3 class="text-2xl font-bold mb-4">1-49 ventes</h3>
+                    <div class="text-4xl font-bold mb-4">1€/vente</div>
+                    <p class="text-indigo-100">Ex: 30 ventes = 30€</p>
+                </div>
+                <div class="bg-gradient-to-br from-purple-600 to-pink-600 p-8 rounded-xl shadow-lg text-white" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-2xl font-bold mb-4">50+ ventes</h3>
+                    <div class="text-4xl font-bold mb-4">1.50€/vente</div>
+                    <p class="text-purple-100">Ex: 100 ventes = 150€</p>
+                </div>
+                <div class="bg-gradient-to-br from-pink-600 to-red-600 p-8 rounded-xl shadow-lg text-white" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-2xl font-bold mb-4">Exemple réel</h3>
+                    <div class="text-4xl font-bold mb-4">200 ventes</div>
+                    <p class="text-pink-100">49×1€ + 151×1.50€ = 275€</p>
+                </div>
+                <div class="bg-gradient-to-br from-red-600 to-orange-500 p-8 rounded-xl shadow-lg text-white" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-2xl font-bold mb-4">Top affilié</h3>
+                    <div class="text-4xl font-bold mb-4">1000 ventes</div>
+                    <p class="text-orange-100">49×1€ + 951×1.50€ = 1475€</p>
+                </div>
+            </div>
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0" data-aos="fade-right">
+                    <div class="bg-gray-50 p-8 rounded-xl">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Simulateur de gains</h3>
+                        <div class="mb-6">
+                            <label class="block text-gray-700 mb-2">Nombre de ventes/mois</label>
+                            <input type="range" min="1" max="500" value="50" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer" id="salesRange">
+                            <div class="flex justify-between mt-2">
+                                <span class="text-sm text-gray-500">1</span>
+                                <span class="text-sm text-gray-500">500</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="flex justify-between items-center mb-4">
+                                <span class="font-medium">Ventes mensuelles</span>
+                                <span class="font-bold" id="monthlySales">50</span>
+                            </div>
+                            <div class="flex justify-between items-center mb-4">
+                                <span class="font-medium"></span>
+                                <span class="font-bold" id="commissionRate"></span>
+                            </div>
+                            <div class="border-t border-gray-200 pt-4">
+                                <div class="flex justify-between items-center">
+                                    <span class="font-medium text-lg">Gains mensuels</span>
+                                    <span class="font-bold text-2xl text-green-600" id="monthlyEarnings">75€</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2" data-aos="fade-left">
+                    <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Évolution des gains</h3>
+                        <div class="relative h-80">
+                            <canvas id="earningsChart"></canvas>
+                        </div>
+                        <div class="mt-6 text-center">
+                            <p class="text-gray-600">Avec de la persévérance et de la régularité, tes gains peuvent exploser en quelques mois</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checklist -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-gray-900 mb-8">Checklist <span class="gradient-text">rapide</span></h2>
+                <div class="bg-white rounded-xl shadow-sm p-8 mb-10">
+                    <ul class="space-y-4">
+                        <li class="flex items-center">
+                            <div class="bg-green-100 p-2 rounded-full mr-4">
+                                <i data-feather="check" class="text-green-600"></i>
+                            </div>
+                            <span class="text-lg font-medium">Crée ton compte Gumroad</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="bg-green-100 p-2 rounded-full mr-4">
+                                <i data-feather="check" class="text-green-600"></i>
+                            </div>
+                            <span class="text-lg font-medium">Contacte Instant Eats pour activer ton affiliation</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="bg-green-100 p-2 rounded-full mr-4">
+                                <i data-feather="check" class="text-green-600"></i>
+                            </div>
+                            <span class="text-lg font-medium">Publie au moins une vidéo par mois</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="bg-green-100 p-2 rounded-full mr-4">
+                                <i data-feather="check" class="text-green-600"></i>
+                            </div>
+                            <span class="text-lg font-medium">Suis tes gains via dashboard Gumroad</span>
+                        </li>
+                    </ul>
+                </div>
+                <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg hover-scale transition">
+                    Commence maintenant et gagne
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Questions <span class="gradient-text">fréquentes</span></h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Trouve les réponses à tes questions sur notre programme d'affiliation</p>
+            </div>
+            <div class="max-w-3xl mx-auto">
+                <div class="space-y-4">
+                    <div class="border border-gray-200 rounded-xl overflow-hidden" data-aos="fade-up">
+                        <button class="flex justify-between items-center w-full p-6 text-left">
+                            <span class="text-lg font-medium text-gray-800">Comment suis-je payé ?</span>
+                            <i data-feather="chevron-down" class="text-indigo-600 transition-transform duration-300"></i>
+                        </button>
+                        <div class="px-6 pb-6 hidden">
+                            <p class="text-gray-600">Nous fixons fixe une commission de 25% dès ton arrivée, et ça peut aller encore plus loin, tu partages ton adresse email de compte unique, chaque vente suivie te rapporte et Gumroad te verse automatiquement ton dû sur PayPal ou compte bancaire.</p>
+                        </div>
+                    </div>
+                    <div class="border border-gray-200 rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="50">
+                        <button class="flex justify-between items-center w-full p-6 text-left">
+                            <span class="text-lg font-medium text-gray-800">Y a-t-il des frais cachés ?</span>
+                            <i data-feather="chevron-down" class="text-indigo-600 transition-transform duration-300"></i>
+                        </button>
+                        <div class="px-6 pb-6 hidden">
+                            <p class="text-gray-600">Absolument pas ! Notre programme d'affiliation est 100% gratuit. Tu ne payes rien pour t'inscrire et commencer à gagner des commissions. Gumroad prend une petite commission sur chaque vente, mais cela ne réduit pas tes gains.</p>
+                        </div>
+                    </div>
+                    <div class="border border-gray-200 rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                        <button class="flex justify-between items-center w-full p-6 text-left">
+                            <span class="text-lg font-medium text-gray-800">Puis-je promouvoir sur plusieurs plateformes ?</span>
+                            <i data-feather="chevron-down" class="text-indigo-600 transition-transform duration-300"></i>
+                        </button>
+                        <div class="px-6 pb-6 hidden">
+                            <p class="text-gray-600">Oui, tout à fait ! Tu peux promouvoir Instant Eats sur Instagram, TikTok, YouTube, ton blog, ton site web, par email... Tous les canaux sont autorisés tant que tu respectes nos conditions générales.</p>
+                        </div>
+                    </div>
+                    <div class="border border-gray-200 rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="150">
+                        <button class="flex justify-between items-center w-full p-6 text-left">
+                            <span class="text-lg font-medium text-gray-800">Combien de temps dure l'affiliation ?</span>
+                            <i data-feather="chevron-down" class="text-indigo-600 transition-transform duration-300"></i>
+                        </button>
+                        <div class="px-6 pb-6 hidden">
+                            <p class="text-gray-600">Ton affiliation est valable tant que tu publies au moins une vidéo ou un post par mois. Si tu arrêtes pendant plus d'un mois, ton compte sera mis en pause et tu ne recevras plus de commissions jusqu'à ce que tu reprennes tes publications.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky CTA -->
+    <div class="fixed bottom-6 right-6 z-50" data-aos="fade-up" data-aos-delay="300">
+        <a href="https://gumroad.com" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white px-6 py-3 rounded-full font-bold shadow-xl hover-scale transition flex items-center">
+            <i data-feather="dollar-sign" class="mr-2"></i>
+            Devenir affilié maintenant
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                <div class="flex items-center space-x-2 mb-6 md:mb-0">
+                    <i data-feather="box" class="text-indigo-400 w-8 h-8"></i>
+                    <span class="text-xl font-bold">Instant Eats</span>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#home" class="text-gray-300 hover:text-white transition">Accueil</a>
+                    <a href="#benefits" class="text-gray-300 hover:text-white transition">Avantages</a>
+                    <a href="#faq" class="text-gray-300 hover:text-white transition">FAQ</a>
+                    <a href="#" class="text-gray-300 hover:text-white transition"></a>
+                    <a href="#" class="text-gray-300 hover:text-white transition"></a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 mb-4 md:mb-0">Ton réseau, tes revenus, ton Instant Eats</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="mail"></i>
+                        </a>
+                    </div>
+                </div>
+                <p class="text-gray-500 text-sm mt-6 text-center">© 2025 Instant Eats. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Support Button -->
+    <div class="fixed bottom-6 left-6 z-50">
+        <button id="supportBtn" class="bg-indigo-600 hover:bg-indigo-700 text-white p-4 rounded-full shadow-xl hover-scale transition">
+            <i data-feather="help-circle" class="w-6 h-6"></i>
+        </button>
+        <div id="supportModal" class="hidden absolute bottom-full left-0 mb-4 w-64 bg-white rounded-xl shadow-xl p-6">
+            <h4 class="font-bold text-gray-800 mb-3">Support Client</h4>
+            <p class="text-gray-600 mb-4">Contactez-nous via email à <span class="font-medium">instant.eats@gmx.com</span><br>Nous répondons rapidement</p>
+            <a href="mailto:instant.eats@gmx.com" class="block w-full bg-indigo-600 hover:bg-indigo-700 text-white text-center py-2 rounded-lg font-medium">
+                Continuer
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Support Button
+        const supportBtn = document.getElementById('supportBtn');
+        const supportModal = document.getElementById('supportModal');
+
+        supportBtn.addEventListener('click', () => {
+            supportModal.classList.toggle('hidden');
+        });
+
+        // Close modal when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!supportBtn.contains(e.target) && !supportModal.contains(e.target)) {
+                supportModal.classList.add('hidden');
+            }
+        });
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        feather.replace();
+
+        // Enhanced hover effects
+        document.querySelectorAll('.hover-scale').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                anime({
+                    targets: el,
+                    scale: 1.05,
+                    duration: 300,
+                    easing: 'easeOutExpo'
+                });
+            });
+            el.addEventListener('mouseleave', () => {
+                anime({
+                    targets: el,
+                    scale: 1,
+                    duration: 300,
+                    easing: 'easeOutExpo'
+                });
+            });
+        });
+
+        // Gradient animation for buttons
+        document.querySelectorAll('[class*="gradient-to-r"]').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                anime({
+                    targets: el,
+                    background: [
+                        'linear-gradient(to right, #3B82F6, #8B5CF6, #EC4899)',
+                        'linear-gradient(to right, #8B5CF6, #EC4899, #3B82F6)'
+                    ],
+                    duration: 1000,
+                    easing: 'linear',
+                    loop: true
+                });
+            });
+        });
+
+        // FAQ accordion
+        document.querySelectorAll('#faq button').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                if (content.classList.contains('hidden')) {
+                    content.classList.remove('hidden');
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    content.classList.add('hidden');
+                    icon.style.transform = 'rotate(0deg)';
+                }
+            });
+        });
+
+        // Earnings Calculator
+        const salesRange = document.getElementById('salesRange');
+        const monthlySales = document.getElementById('monthlySales');
+        const commissionRate = document.getElementById('commissionRate');
+        const monthlyEarnings = document.getElementById('monthlyEarnings');
+
+        salesRange.addEventListener('input', () => {
+            const sales = parseInt(salesRange.value);
+            monthlySales.textContent = sales;
+            
+            let earnings = sales <= 49 ? sales * 1 : 49 * 1 + (sales - 49) * 1.5;
+            let rate = sales <= 49 ? 1 : 1.5;
+            
+            commissionRate.textContent = sales <= 49 ? "1€/vente" : "1€ (1-49) + 1.50€ (50+)";
+            monthlyEarnings.textContent = `${Math.floor(earnings)}€`;
+            updateChart(sales);
+        });
+
+        // Chart.js Configuration
+        const ctx = document.getElementById('earningsChart').getContext('2d');
+        const chart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['Mois 1', 'Mois 2', 'Mois 3', 'Mois 4', 'Mois 5', 'Mois 6'],
+                datasets: [{
+                    label: 'Gains cumulés (€)',
+                    data: [75, 150, 225, 300, 375, 450],
+                    borderColor: '#4f46e5',
+                    backgroundColor: 'rgba(79, 70, 229, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                return `Gains: ${context.parsed.y}€`;
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: 'rgba(0, 0, 0, 0.05)'
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false
+                        }
+                    }
+                }
+            }
+        });
+
+        function updateChart(sales) {
+            const earnings = sales <= 49 ? sales * 1 : 49 * 1 + (sales - 49) * 1.5;
+            const newData = [];
+            let cumulative = 0;
+            
+            for (let i = 0; i < 6; i++) {
+                cumulative += earnings;
+                newData.push(Math.floor(cumulative));
+            }
+            chart.data.datasets[0].data = newData;
+            chart.update();
+        }
+    </script>
+</body>
+</html>
